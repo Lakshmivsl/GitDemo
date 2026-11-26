@@ -13,16 +13,20 @@ public class Annot2 {
 		System.out.println("I am the First");
 		System.out.println("I am the Second");
 		System.out.println("I am the Third");
+		System.out.println("I am the Four");
+		System.out.println("I am the Five");
 	}
 	
 	@Test
 	public void software()
 	{
 		System.out.println("I am the Test");
+		System.out.println("I am the Test1");
 	}
 	@AfterSuite
 	public void deinstallsoftware()
 	{
+		System.out.println("I am the BefoeLast");
 		System.out.println("I am the Last");
 	}
 	
