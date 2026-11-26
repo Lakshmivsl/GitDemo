@@ -11,6 +11,8 @@ public class Annot2 {
 	public void installsoftware()
 	{
 		System.out.println("I am the First");
+		System.out.println("I am the Second");
+		System.out.println("I am the Third");
 	}
 	
 	@Test
