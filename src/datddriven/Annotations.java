@@ -59,7 +59,7 @@ public void FlightBooking()
 public Object[][] getData()
 {
 	//i stands for number of times testcase should run
-	//j stands for no of parametrs it should send for one go
+	//j stands for no of parameters it should send for one go
 	Object[][] data=new Object[3][3];
 	data[0][0]="1abcd";
 	data[0][1]="1xyz";
