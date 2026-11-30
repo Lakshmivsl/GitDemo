@@ -6,28 +6,27 @@ import org.testng.annotations.Test;
 
 public class Annot2 {
 
-	
 	@BeforeSuite
-	public void installsoftware()
-	{
+	public void installsoftware() {
 		System.out.println("I am the First");
 		System.out.println("I am the Second");
 		System.out.println("I am the Third");
 		System.out.println("I am the Four");
 		System.out.println("I am the Five");
 	}
-	
+
 	@Test
-	public void software()
-	{
+	public void software() {
 		System.out.println("I am the Test");
 		System.out.println("I am the Test1");
+		System.out.println("I am the Test2");
+		System.out.println("I am the Test3");
 	}
+
 	@AfterSuite
-	public void deinstallsoftware()
-	{
+	public void deinstallsoftware() {
 		System.out.println("I am the BefoeLast");
 		System.out.println("I am the Last");
 	}
-	
+
 }
